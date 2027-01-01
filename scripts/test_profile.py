@@ -28,6 +28,13 @@ class ProfileTests(unittest.TestCase):
             "missing side projects": self.readme.split(b"## Side projects", 1)[0],
             "wrong product": self.readme.replace(b"https://simbahr.com/", b"https://example.com/"),
             "wrong store app": self.readme.replace(b"com.collectionsapp", b"com.other.app"),
+            "wrong Last Done tester link": self.readme.replace(
+                b"com.ayan.lastdone", b"com.other.app"
+            ),
+            "unverified Last Done public listing": self.readme.replace(
+                b"https://play.google.com/apps/testing/com.ayan.lastdone",
+                b"https://play.google.com/store/apps/details?id=com.ayan.lastdone"
+            ),
             "private testing link": self.readme.replace(
                 b"https://play.google.com/store/apps/details?id=com.collectionsapp&hl=en_GB",
                 b"https://play.google.com/apps/testing/com.collectionsapp"

@@ -16,6 +16,7 @@ SECTIONS = {
               "https://play.google.com/store/apps/details?id=com.collectionsapp&hl=en_GB"),),
         ),
         "SimbaHR": ("https://simbahr.com/", ()),
+        "Last Done": ("https://play.google.com/apps/testing/com.ayan.lastdone", ()),
     },
 }
 LINK = re.compile(r"\[([^\[\]\n]+)\]\((https://[^\s()]+)\)")
